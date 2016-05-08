@@ -2,7 +2,10 @@ For installing in Lumen:
 
 In app.php:
 
-    
+    // use the customized Application 
+    $app = new App\Application(
+    realpath(__DIR__.'/../')
+    );
     $app->configure('auth');
     $app->register(App\Providers\JwtAuthGuardServiceProvider::class);
 
